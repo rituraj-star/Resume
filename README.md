@@ -1,0 +1,1 @@
+Enthusiastic and goal-oriented Computer Science student with strong problem-solving skills in Data Structures and Algorithms (DSA). Experienced in backend development using Node.js, Express.js, and MongoDB, along with proficiency in Java and API integration. Passionate about developing scalable applications and continuously learning modern technologies.
